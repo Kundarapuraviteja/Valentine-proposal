@@ -10,7 +10,7 @@ A fun and interactive Valentine proposal built using **HTML, CSS, and JavaScript
 - Click GIF to return home
 
 ## Live Demo
-https://<your-username>.github.io/valentine-proposal/
+https://kundarapuraviteja.github.io/Valentine-proposal/
 
 ##  Tech Stack
 - HTML
